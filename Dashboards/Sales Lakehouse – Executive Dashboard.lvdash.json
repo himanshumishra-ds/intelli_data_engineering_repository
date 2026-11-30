@@ -1,0 +1,1896 @@
+{
+  "datasets": [
+    {
+      "name": "f062bdca",
+      "displayName": "Executive KPI Summary Overview Dataset",
+      "config": {
+        "version": "1.1",
+        "source": "SELECT * FROM saleslake_dev.gold_dev.vw_exec_kpi_summary",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "3c3d98bb",
+      "displayName": "vw_category_performance",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_category_performance",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "67786f7e",
+      "displayName": "vw_channel_perf",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_channel_perf",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "0d85ae52",
+      "displayName": "vw_customer_360",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_customer_360",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "d7887281",
+      "displayName": "vw_customer_segment_perf",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_customer_segment_perf",
+        "dimensions": [
+          {
+            "expr": "segment"
+          }
+        ],
+        "measures": [
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "customers",
+            "expr": "SUM(customers)"
+          },
+          {
+            "name": "orders",
+            "expr": "SUM(orders)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "24729167",
+      "displayName": "vw_discount_effectiveness",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_discount_effectiveness",
+        "dimensions": [
+          {
+            "expr": "discount_code"
+          },
+          {
+            "expr": "discount_name"
+          },
+          {
+            "expr": "discount_type"
+          }
+        ],
+        "measures": [
+          {
+            "name": "gross_revenue",
+            "expr": "SUM(gross_revenue)"
+          },
+          {
+            "name": "discount_given",
+            "expr": "SUM(discount_given)"
+          },
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "orders",
+            "expr": "SUM(orders)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "d46db74f",
+      "displayName": "vw_discount_vs_nondiscount",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_discount_vs_nondiscount",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "d42e252f",
+      "displayName": "vw_exec_kpi_summary",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_exec_kpi_summary",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "3aeb9613",
+      "displayName": "vw_invoice_aging",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_invoice_aging"
+      }
+    },
+    {
+      "name": "4dc4fa14",
+      "displayName": "vw_invoice_overdue",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_invoice_overdue"
+      }
+    },
+    {
+      "name": "1260bf53",
+      "displayName": "vw_invoice_status_summary",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_invoice_status_summary"
+      }
+    },
+    {
+      "name": "3219c6a1",
+      "displayName": "vw_monthly_new_vs_returning",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_monthly_new_vs_returning",
+        "dimensions": [
+          {
+            "name": "month_date",
+            "expr": "try_to_date(year_month, 'yyyy-MM')"
+          },
+          {
+            "expr": "year_month"
+          }
+        ],
+        "measures": [
+          {
+            "name": "new_customers",
+            "expr": "SUM(new_customers)"
+          },
+          {
+            "name": "returning_customers",
+            "expr": "SUM(returning_customers)"
+          },
+          {
+            "name": "new_customer_revenue",
+            "expr": "SUM(new_customer_revenue)"
+          },
+          {
+            "name": "returning_customer_revenue",
+            "expr": "SUM(returning_customer_revenue)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "c7453ed9",
+      "displayName": "vw_payment_method_perf",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_payment_method_perf",
+        "dimensions": [
+          {
+            "expr": "payment_method"
+          }
+        ],
+        "measures": [
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "orders",
+            "expr": "SUM(orders)"
+          },
+          {
+            "name": "customers",
+            "expr": "SUM(customers)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "6408d06e",
+      "displayName": "vw_product_performance",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_product_performance"
+      }
+    },
+    {
+      "name": "c397889d",
+      "displayName": "vw_regional_performance",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_regional_performance",
+        "dimensions": [
+          {
+            "expr": "region_id"
+          },
+          {
+            "expr": "region_code"
+          },
+          {
+            "expr": "region_name"
+          }
+        ],
+        "measures": [
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "orders",
+            "expr": "SUM(orders)"
+          },
+          {
+            "name": "stores",
+            "expr": "SUM(stores)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "c7516128",
+      "displayName": "vw_sales_daily",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_sales_daily"
+      }
+    },
+    {
+      "name": "99b06522",
+      "displayName": "vw_sales_monthly",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_sales_monthly",
+        "dimensions": [
+          {
+            "name": "month_date",
+            "expr": "make_date(year, month, 1)"
+          },
+          {
+            "expr": "year"
+          },
+          {
+            "expr": "month"
+          },
+          {
+            "expr": "year_month"
+          },
+          {
+            "expr": "fiscal_year"
+          },
+          {
+            "expr": "fiscal_quarter"
+          }
+        ],
+        "measures": [
+          {
+            "name": "net_revenue",
+            "expr": "SUM(net_revenue)"
+          },
+          {
+            "name": "gross_revenue",
+            "expr": "SUM(gross_revenue)"
+          },
+          {
+            "name": "gross_profit",
+            "expr": "SUM(gross_profit)"
+          },
+          {
+            "name": "orders",
+            "expr": "SUM(orders)"
+          },
+          {
+            "name": "units_sold",
+            "expr": "SUM(units_sold)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "4df682d4",
+      "displayName": "vw_sales_yoy",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_sales_yoy"
+      }
+    },
+    {
+      "name": "a528953b",
+      "displayName": "vw_store_performance",
+      "config": {
+        "version": "1.1",
+        "source": "SELECT * FROM saleslake_dev.gold_dev.vw_store_performance ORDER BY net_revenue DESC",
+        "dimensions": [
+          {
+            "expr": "revenue_rank"
+          },
+          {
+            "expr": "store_id"
+          },
+          {
+            "expr": "store_code"
+          },
+          {
+            "expr": "store_name"
+          },
+          {
+            "expr": "store_type"
+          },
+          {
+            "expr": "store_city"
+          },
+          {
+            "expr": "store_state"
+          },
+          {
+            "expr": "net_revenue"
+          },
+          {
+            "expr": "gross_profit"
+          },
+          {
+            "expr": "gross_margin_pct"
+          },
+          {
+            "expr": "orders"
+          },
+          {
+            "expr": "avg_order_value"
+          }
+        ],
+        "measures": [
+          {
+            "name": "store_count",
+            "expr": "COUNT(*)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "77acb23f",
+      "displayName": "vw_top10_products",
+      "config": {
+        "version": "1.1",
+        "source": "saleslake_dev.gold_dev.vw_top10_products",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "8f43761c",
+      "displayName": "Executive",
+      "layout": [
+        {
+          "widget": {
+            "name": "total-net-revenue",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "sum(gross_revenue)",
+                      "expression": "SUM(`gross_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Net Revenue",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(gross_revenue)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 1,
+            "y": 0,
+            "width": 6,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "gross-profit",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "sum(gross_profit)",
+                      "expression": "SUM(`gross_profit`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Gross Profit",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(gross_profit)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 2,
+            "width": 6,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_net_revenue",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "sum(net_revenue)",
+                      "expression": "SUM(`net_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Total Net Revenue"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(net_revenue)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_gross_profit",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "sum(gross_profit)",
+                      "expression": "SUM(`gross_profit`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Total Profit"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(gross_profit)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_margin",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "avg(gross_margin_pct)",
+                      "expression": "AVG(`gross_margin_pct`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Gross Margin %"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "avg(gross_margin_pct)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_aov",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "avg(avg_order_value)",
+                      "expression": "AVG(`avg_order_value`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Avg Order Value"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "avg(avg_order_value)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_customers",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "sum(unique_customers)",
+                      "expression": "SUM(`unique_customers`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Unique Customers"
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(unique_customers)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 10,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "monthly_sales_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "99b06522",
+                  "fields": [
+                    {
+                      "name": "month_date",
+                      "expression": "`month_date`"
+                    },
+                    {
+                      "name": "measure(net_revenue)",
+                      "expression": "MEASURE(`net_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Monthly Sales Trend"
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_date",
+                  "displayName": "Month",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(net_revenue)",
+                  "displayName": "Net Revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 3,
+            "width": 12,
+            "height": 7
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "7f189ec1",
+      "displayName": "Products",
+      "layout": [
+        {
+          "widget": {
+            "name": "top10_products_revenue",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "77acb23f",
+                  "fields": [
+                    {
+                      "name": "sum(net_revenue)",
+                      "expression": "SUM(`net_revenue`)"
+                    },
+                    {
+                      "name": "product_name",
+                      "expression": "`product_name`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Top 10 Products by Revenue"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "sum(net_revenue)",
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Net Revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "y": {
+                  "fieldName": "product_name",
+                  "displayName": "Product",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "x-reversed"
+                    }
+                  }
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 7,
+            "height": 8
+          }
+        },
+        {
+          "widget": {
+            "name": "revenue_by_category",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "3c3d98bb",
+                  "fields": [
+                    {
+                      "name": "sum(net_revenue)",
+                      "expression": "SUM(`net_revenue`)"
+                    },
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue by Category"
+              },
+              "version": 3,
+              "widgetType": "pie",
+              "encodings": {
+                "angle": {
+                  "fieldName": "sum(net_revenue)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Net Revenue"
+                },
+                "color": {
+                  "fieldName": "category",
+                  "displayName": "Category",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 7,
+            "y": 0,
+            "width": 5,
+            "height": 8
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "b6716c3e",
+      "displayName": "Regional / Store",
+      "layout": [
+        {
+          "widget": {
+            "name": "revenue_by_region",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c397889d",
+                  "fields": [
+                    {
+                      "name": "region_name",
+                      "expression": "`region_name`"
+                    },
+                    {
+                      "name": "measure(net_revenue)",
+                      "expression": "MEASURE(`net_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Revenue by Region"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "region_name",
+                  "displayName": "Region",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(net_revenue)",
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Net Revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "store_ranking",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "a528953b",
+                  "fields": [
+                    {
+                      "name": "revenue_rank",
+                      "expression": "`revenue_rank`"
+                    },
+                    {
+                      "name": "store_name",
+                      "expression": "`store_name`"
+                    },
+                    {
+                      "name": "store_type",
+                      "expression": "`store_type`"
+                    },
+                    {
+                      "name": "store_city",
+                      "expression": "`store_city`"
+                    },
+                    {
+                      "name": "store_state",
+                      "expression": "`store_state`"
+                    },
+                    {
+                      "name": "net_revenue",
+                      "expression": "`net_revenue`"
+                    },
+                    {
+                      "name": "gross_profit",
+                      "expression": "`gross_profit`"
+                    },
+                    {
+                      "name": "gross_margin_pct",
+                      "expression": "`gross_margin_pct`"
+                    },
+                    {
+                      "name": "orders",
+                      "expression": "`orders`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Store Performance Ranking"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "revenue_rank",
+                    "displayName": "Rank"
+                  },
+                  {
+                    "fieldName": "store_name",
+                    "displayName": "Store"
+                  },
+                  {
+                    "fieldName": "store_type",
+                    "displayName": "Type"
+                  },
+                  {
+                    "fieldName": "store_city",
+                    "displayName": "City"
+                  },
+                  {
+                    "fieldName": "store_state",
+                    "displayName": "State"
+                  },
+                  {
+                    "fieldName": "net_revenue",
+                    "format": {
+                      "type": "number-currency",
+                      "currencyCode": "USD",
+                      "abbreviation": "none",
+                      "decimalPlaces": {
+                        "type": "exact",
+                        "places": 0
+                      }
+                    },
+                    "displayName": "Net Revenue"
+                  },
+                  {
+                    "fieldName": "gross_profit",
+                    "format": {
+                      "type": "number-currency",
+                      "currencyCode": "USD",
+                      "abbreviation": "none",
+                      "decimalPlaces": {
+                        "type": "exact",
+                        "places": 0
+                      }
+                    },
+                    "displayName": "Gross Profit"
+                  },
+                  {
+                    "fieldName": "gross_margin_pct",
+                    "displayName": "Gross Margin %"
+                  },
+                  {
+                    "fieldName": "orders",
+                    "displayName": "Orders"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 6,
+            "width": 12,
+            "height": 8
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "7d47f71b",
+      "displayName": "Global Filters",
+      "layout": [
+        {
+          "widget": {
+            "name": "90d35c2b",
+            "queries": [
+              {
+                "name": "dashboards/01f1ec8734f21cc2ad9200569edd5e62/datasets/01f1ec89c61d17ce8d7957c19707dd3d_net_revenue",
+                "query": {
+                  "datasetName": "d42e252f",
+                  "fields": [
+                    {
+                      "name": "net_revenue",
+                      "expression": "`net_revenue`"
+                    },
+                    {
+                      "name": "net_revenue_associativity",
+                      "expression": "COUNT_IF(`associative_filter_predicate_group`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "frame": {
+                "showTitle": true,
+                "showDescription": false
+              },
+              "widgetType": "filter-single-select",
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "net_revenue",
+                    "queryName": "dashboards/01f1ec8734f21cc2ad9200569edd5e62/datasets/01f1ec89c61d17ce8d7957c19707dd3d_net_revenue"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 4,
+            "width": 1,
+            "height": 2
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_GLOBAL_FILTERS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "e840903f",
+      "displayName": "Customers",
+      "layout": [
+        {
+          "widget": {
+            "name": "segment_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d7887281",
+                  "fields": [
+                    {
+                      "name": "segment",
+                      "expression": "`segment`"
+                    },
+                    {
+                      "name": "measure(net_revenue)",
+                      "expression": "MEASURE(`net_revenue`)"
+                    },
+                    {
+                      "name": "measure(gross_profit)",
+                      "expression": "MEASURE(`gross_profit`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Performance by Customer Segment"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "group"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "segment",
+                  "displayName": "Segment",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "fields": [
+                    {
+                      "fieldName": "measure(net_revenue)",
+                      "displayName": "Net Revenue"
+                    },
+                    {
+                      "fieldName": "measure(gross_profit)",
+                      "displayName": "Gross Profit"
+                    }
+                  ]
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "new_vs_returning",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "3219c6a1",
+                  "fields": [
+                    {
+                      "name": "month_date",
+                      "expression": "`month_date`"
+                    },
+                    {
+                      "name": "measure(new_customers)",
+                      "expression": "MEASURE(`new_customers`)"
+                    },
+                    {
+                      "name": "measure(returning_customers)",
+                      "expression": "MEASURE(`returning_customers`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Monthly New vs Returning Customers"
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month_date",
+                  "displayName": "Month",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "fields": [
+                    {
+                      "fieldName": "measure(new_customers)",
+                      "displayName": "New Customers"
+                    },
+                    {
+                      "fieldName": "measure(returning_customers)",
+                      "displayName": "Returning Customers"
+                    }
+                  ]
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "customer_360_table",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "0d85ae52",
+                  "fields": [
+                    {
+                      "name": "customer_name",
+                      "expression": "`customer_name`"
+                    },
+                    {
+                      "name": "segment",
+                      "expression": "`segment`"
+                    },
+                    {
+                      "name": "customer_city",
+                      "expression": "`customer_city`"
+                    },
+                    {
+                      "name": "customer_state",
+                      "expression": "`customer_state`"
+                    },
+                    {
+                      "name": "orders",
+                      "expression": "`orders`"
+                    },
+                    {
+                      "name": "lifetime_revenue",
+                      "expression": "`lifetime_revenue`"
+                    },
+                    {
+                      "name": "lifetime_profit",
+                      "expression": "`lifetime_profit`"
+                    },
+                    {
+                      "name": "avg_order_value",
+                      "expression": "`avg_order_value`"
+                    },
+                    {
+                      "name": "last_purchase_date",
+                      "expression": "`last_purchase_date`"
+                    },
+                    {
+                      "name": "recency_days",
+                      "expression": "`recency_days`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Customer 360"
+              },
+              "version": 2,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "customer_name",
+                    "useForSearch": true,
+                    "displayName": "Customer"
+                  },
+                  {
+                    "fieldName": "segment",
+                    "displayName": "Segment"
+                  },
+                  {
+                    "fieldName": "customer_city",
+                    "displayName": "City"
+                  },
+                  {
+                    "fieldName": "customer_state",
+                    "displayName": "State"
+                  },
+                  {
+                    "fieldName": "orders",
+                    "displayName": "Orders"
+                  },
+                  {
+                    "fieldName": "lifetime_revenue",
+                    "format": {
+                      "type": "number-currency",
+                      "currencyCode": "USD",
+                      "abbreviation": "none",
+                      "decimalPlaces": {
+                        "type": "exact",
+                        "places": 0
+                      }
+                    },
+                    "displayName": "Lifetime Revenue"
+                  },
+                  {
+                    "fieldName": "lifetime_profit",
+                    "format": {
+                      "type": "number-currency",
+                      "currencyCode": "USD",
+                      "abbreviation": "none",
+                      "decimalPlaces": {
+                        "type": "exact",
+                        "places": 0
+                      }
+                    },
+                    "displayName": "Lifetime Profit"
+                  },
+                  {
+                    "fieldName": "avg_order_value",
+                    "format": {
+                      "type": "number-currency",
+                      "currencyCode": "USD",
+                      "abbreviation": "none",
+                      "decimalPlaces": {
+                        "type": "exact",
+                        "places": 0
+                      }
+                    },
+                    "displayName": "Avg Order Value"
+                  },
+                  {
+                    "fieldName": "last_purchase_date",
+                    "displayName": "Last Purchase"
+                  },
+                  {
+                    "fieldName": "recency_days",
+                    "displayName": "Recency (days)"
+                  }
+                ]
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 7,
+            "width": 12,
+            "height": 8
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "547a71c7",
+      "displayName": "Discount / Channel",
+      "layout": [
+        {
+          "widget": {
+            "name": "discount_vs_nondiscount",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "d46db74f",
+                  "fields": [
+                    {
+                      "name": "sale_type",
+                      "expression": "`sale_type`"
+                    },
+                    {
+                      "name": "sum(net_revenue)",
+                      "expression": "SUM(`net_revenue`)"
+                    },
+                    {
+                      "name": "sum(gross_profit)",
+                      "expression": "SUM(`gross_profit`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Discounted vs Non-Discounted Sales"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "group"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "sale_type",
+                  "displayName": "Sale Type",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "fields": [
+                    {
+                      "fieldName": "sum(net_revenue)",
+                      "displayName": "Net Revenue"
+                    },
+                    {
+                      "fieldName": "sum(gross_profit)",
+                      "displayName": "Gross Profit"
+                    }
+                  ]
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "channel_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "67786f7e",
+                  "fields": [
+                    {
+                      "name": "channel",
+                      "expression": "`channel`"
+                    },
+                    {
+                      "name": "sum(net_revenue)",
+                      "expression": "SUM(`net_revenue`)"
+                    },
+                    {
+                      "name": "sum(gross_profit)",
+                      "expression": "SUM(`gross_profit`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Performance by Channel"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "group"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "channel",
+                  "displayName": "Channel",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                },
+                "y": {
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "fields": [
+                    {
+                      "fieldName": "sum(net_revenue)",
+                      "displayName": "Net Revenue"
+                    },
+                    {
+                      "fieldName": "sum(gross_profit)",
+                      "displayName": "Gross Profit"
+                    }
+                  ]
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "payment_method_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "c7453ed9",
+                  "fields": [
+                    {
+                      "name": "payment_method",
+                      "expression": "`payment_method`"
+                    },
+                    {
+                      "name": "measure(net_revenue)",
+                      "expression": "MEASURE(`net_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Performance by Payment Method"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "payment_method",
+                  "displayName": "Payment Method",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(net_revenue)",
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Net Revenue",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 7,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "discount_effectiveness",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "24729167",
+                  "fields": [
+                    {
+                      "name": "measure(net_revenue)",
+                      "expression": "MEASURE(`net_revenue`)"
+                    },
+                    {
+                      "name": "measure(discount_given)",
+                      "expression": "MEASURE(`discount_given`)"
+                    },
+                    {
+                      "name": "discount_name",
+                      "expression": "`discount_name`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Discount Effectiveness"
+              },
+              "version": 3,
+              "mark": {
+                "layout": "group"
+              },
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "format": {
+                    "type": "number-currency",
+                    "currencyCode": "USD",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "fields": [
+                    {
+                      "fieldName": "measure(net_revenue)",
+                      "displayName": "Net Revenue"
+                    },
+                    {
+                      "fieldName": "measure(discount_given)",
+                      "displayName": "Discount Given"
+                    }
+                  ]
+                },
+                "y": {
+                  "fieldName": "discount_name",
+                  "displayName": "Discount",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 7,
+            "width": 6,
+            "height": 7
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "5e0bc2fd",
+      "displayName": "Invoice / AR",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "1f1d26fd",
+      "displayName": "Untitled page",
+      "pageType": "PAGE_TYPE_CANVAS"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
